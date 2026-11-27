@@ -6,8 +6,9 @@
 3. The SAFEST whelping box for newborn puppies 🐾 #shorts #newbornpuppies #3danimation
 
 ## Description
-4 newborn puppies. 4 dangers. 4 fixes 🐶🍼
-🔥 Newborns can't stay warm → heat lamp over ONE corner (so they can move away)
+A blanket on the floor is NOT enough for newborn puppies 🐶🍼
+🧱 Puppies crawl away and get cold → walls: a real whelping box
+🔥 Still not warm enough → heat lamp over ONE corner (so they can move away)
 🛡️ Mama can lie on them → pig rails around the walls
 🧺 Loose blankets can trap them → a fitted pad, tight to the walls
 💧 Deep bowls are dangerous → water up high, for mama only
